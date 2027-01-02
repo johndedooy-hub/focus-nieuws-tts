@@ -24,7 +24,7 @@ jobs:
       - name: Install dependencies
         run: |
           python -m pip install --upgrade pip
-          pip install feedparser pydub mutagen requests python-dateutil faster-whisper
+          pip install feedparser pydub mutagen requests python-dateutil faster-whisper "av<19"
           sudo apt-get update
           sudo apt-get install -y ffmpeg
 
